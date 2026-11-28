@@ -1,0 +1,587 @@
+{
+ "generated": "2026-11-29 00:26",
+ "lr": 0.001,
+ "n_scan_sequences": 2000,
+ "seeds": [
+  1337,
+  1338,
+  1339
+ ],
+ "fig1_atg_scan": {
+  "mean_delta_mrl_by_frame": {
+   "in frame with the CDS": 0.1186,
+   "out of frame (+1)": -1.3878,
+   "out of frame (+2)": -1.0407
+  },
+  "mean_delta_mrl_first_6_nt": {
+   "in frame with the CDS": -0.0921,
+   "out of frame (+1)": -1.1087,
+   "out of frame (+2)": -1.0202
+  },
+  "expectation": "out-of-frame worse than in-frame; the effect weakens near the cap",
+  "per_position": {
+   "in frame with the CDS": [
+    [
+     2,
+     -0.1936
+    ],
+    [
+     5,
+     0.0094
+    ],
+    [
+     8,
+     0.1359
+    ],
+    [
+     11,
+     0.133
+    ],
+    [
+     14,
+     0.1522
+    ],
+    [
+     17,
+     0.1142
+    ],
+    [
+     20,
+     0.175
+    ],
+    [
+     23,
+     0.143
+    ],
+    [
+     26,
+     0.0981
+    ],
+    [
+     29,
+     0.1168
+    ],
+    [
+     32,
+     0.1138
+    ],
+    [
+     35,
+     0.1706
+    ],
+    [
+     38,
+     0.1522
+    ],
+    [
+     41,
+     0.1691
+    ],
+    [
+     44,
+     0.175
+    ],
+    [
+     47,
+     0.2335
+    ]
+   ],
+   "out of frame (+1)": [
+    [
+     1,
+     -0.7006
+    ],
+    [
+     4,
+     -1.5167
+    ],
+    [
+     7,
+     -1.5774
+    ],
+    [
+     10,
+     -1.6057
+    ],
+    [
+     13,
+     -1.5235
+    ],
+    [
+     16,
+     -1.3914
+    ],
+    [
+     19,
+     -1.2209
+    ],
+    [
+     22,
+     -1.3998
+    ],
+    [
+     25,
+     -1.499
+    ],
+    [
+     28,
+     -1.4033
+    ],
+    [
+     31,
+     -1.5359
+    ],
+    [
+     34,
+     -1.5199
+    ],
+    [
+     37,
+     -1.3997
+    ],
+    [
+     40,
+     -1.4432
+    ],
+    [
+     43,
+     -1.0195
+    ],
+    [
+     46,
+     -1.4481
+    ]
+   ],
+   "out of frame (+2)": [
+    [
+     0,
+     -0.7267
+    ],
+    [
+     3,
+     -1.3137
+    ],
+    [
+     6,
+     -1.3774
+    ],
+    [
+     9,
+     -1.2602
+    ],
+    [
+     12,
+     -1.222
+    ],
+    [
+     15,
+     -1.0334
+    ],
+    [
+     18,
+     -0.9407
+    ],
+    [
+     21,
+     -0.956
+    ],
+    [
+     24,
+     -1.0553
+    ],
+    [
+     27,
+     -1.1159
+    ],
+    [
+     30,
+     -1.0867
+    ],
+    [
+     33,
+     -1.1465
+    ],
+    [
+     36,
+     -1.0325
+    ],
+    [
+     39,
+     -1.0155
+    ],
+    [
+     42,
+     -0.9196
+    ],
+    [
+     45,
+     -0.449
+    ]
+   ]
+  }
+ },
+ "fig2_kozak_context": {
+  "delta_by_position_and_base": [
+   {
+    "position": -1,
+    "base": "A",
+    "delta": 0.02
+   },
+   {
+    "position": -1,
+    "base": "C",
+    "delta": 0.0075
+   },
+   {
+    "position": -1,
+    "base": "G",
+    "delta": -0.0567
+   },
+   {
+    "position": -1,
+    "base": "T",
+    "delta": 0.0583
+   },
+   {
+    "position": -2,
+    "base": "A",
+    "delta": 0.0561
+   },
+   {
+    "position": -2,
+    "base": "C",
+    "delta": 0.0319
+   },
+   {
+    "position": -2,
+    "base": "G",
+    "delta": -0.1209
+   },
+   {
+    "position": -2,
+    "base": "T",
+    "delta": 0.1173
+   },
+   {
+    "position": -3,
+    "base": "A",
+    "delta": 0.1323
+   },
+   {
+    "position": -3,
+    "base": "C",
+    "delta": 0.0002
+   },
+   {
+    "position": -3,
+    "base": "G",
+    "delta": 0.027
+   },
+   {
+    "position": -3,
+    "base": "T",
+    "delta": -0.1732
+   },
+   {
+    "position": -4,
+    "base": "A",
+    "delta": -0.0102
+   },
+   {
+    "position": -4,
+    "base": "C",
+    "delta": 0.008
+   },
+   {
+    "position": -4,
+    "base": "G",
+    "delta": 0.0099
+   },
+   {
+    "position": -4,
+    "base": "T",
+    "delta": 0.0866
+   },
+   {
+    "position": -5,
+    "base": "A",
+    "delta": -0.0034
+   },
+   {
+    "position": -5,
+    "base": "C",
+    "delta": -0.0081
+   },
+   {
+    "position": -5,
+    "base": "G",
+    "delta": -0.0828
+   },
+   {
+    "position": -5,
+    "base": "T",
+    "delta": 0.0901
+   },
+   {
+    "position": -6,
+    "base": "A",
+    "delta": 0.0962
+   },
+   {
+    "position": -6,
+    "base": "C",
+    "delta": -0.005
+   },
+   {
+    "position": -6,
+    "base": "G",
+    "delta": -0.0303
+   },
+   {
+    "position": -6,
+    "base": "T",
+    "delta": -0.062
+   }
+  ],
+  "purine_advantage_at_minus3": 0.1661,
+  "largest_absolute_effect_position": -3,
+  "expectation": "a purine at -3 helps most; a strong context raises MRL"
+ },
+ "fig3_saturation_mutagenesis": {
+  "genes": {
+   "CPOX": {
+    "wild_type_predicted_mrl": 7.2533,
+    "clinvar_changes_marked": [
+     {
+      "position": 40,
+      "new_base": "A",
+      "predicted_delta": -3.0959
+     }
+    ],
+    "mean_delta_changes_creating_atg": -2.4075,
+    "n_creating_atg": 10,
+    "mean_delta_changes_destroying_atg": null,
+    "n_destroying_atg": 0,
+    "mean_delta_all_changes": -0.1515
+   },
+   "TMEM127": {
+    "wild_type_predicted_mrl": 5.2137,
+    "clinvar_changes_marked": [
+     {
+      "position": 32,
+      "new_base": "T",
+      "predicted_delta": -2.8606
+     }
+    ],
+    "mean_delta_changes_creating_atg": -1.6281,
+    "n_creating_atg": 2,
+    "mean_delta_changes_destroying_atg": null,
+    "n_destroying_atg": 0,
+    "mean_delta_all_changes": 0.0904
+   },
+   "RPL5": {
+    "wild_type_predicted_mrl": 7.1283,
+    "clinvar_changes_marked": [
+     {
+      "position": 4,
+      "new_base": "T",
+      "predicted_delta": 0.0829
+     },
+     {
+      "position": 4,
+      "new_base": "A",
+      "predicted_delta": -3.0575
+     },
+     {
+      "position": 4,
+      "new_base": "G",
+      "predicted_delta": 0.0029
+     }
+    ],
+    "mean_delta_changes_creating_atg": -0.7569,
+    "n_creating_atg": 6,
+    "mean_delta_changes_destroying_atg": null,
+    "n_destroying_atg": 0,
+    "mean_delta_all_changes": -0.0463
+   }
+  },
+  "expectation": "the largest effects create or destroy an ATG"
+ },
+ "fig4_saliency": {
+  "mean_last10_over_mean_first10": 0.6657,
+  "argmax_position": 7,
+  "per_position": [
+   0.31758,
+   0.40395,
+   0.35497,
+   0.49758,
+   0.64557,
+   0.61161,
+   0.67792,
+   0.69833,
+   0.66471,
+   0.65376,
+   0.65052,
+   0.61989,
+   0.67203,
+   0.65549,
+   0.61701,
+   0.60965,
+   0.5675,
+   0.52534,
+   0.56126,
+   0.59447,
+   0.55282,
+   0.54979,
+   0.5334,
+   0.50858,
+   0.53547,
+   0.55063,
+   0.5174,
+   0.54608,
+   0.53667,
+   0.48968,
+   0.50193,
+   0.5156,
+   0.48979,
+   0.49451,
+   0.52399,
+   0.50606,
+   0.51006,
+   0.49357,
+   0.47214,
+   0.46766,
+   0.41786,
+   0.39573,
+   0.39611,
+   0.3615,
+   0.33843,
+   0.31658,
+   0.37381,
+   0.42245,
+   0.37899,
+   0.27723
+  ],
+  "expectation": "the last ~10 nt before the CDS carry the most weight",
+  "post_hoc_by_subset": {
+   "with_upstream_atg": {
+    "last10_over_first10": 0.6232,
+    "argmax_position": 6,
+    "overall_mean": 0.639
+   },
+   "no_upstream_atg": {
+    "last10_over_first10": 1.314,
+    "argmax_position": 47,
+    "overall_mean": 0.2171
+   }
+  },
+  "per_position_with_atg": [
+   0.37118,
+   0.49092,
+   0.44031,
+   0.63076,
+   0.84097,
+   0.78507,
+   0.9218,
+   0.91306,
+   0.83823,
+   0.80824,
+   0.89591,
+   0.84172,
+   0.88997,
+   0.82081,
+   0.77707,
+   0.73816,
+   0.68739,
+   0.66457,
+   0.70971,
+   0.74601,
+   0.66847,
+   0.69542,
+   0.69282,
+   0.66933,
+   0.67223,
+   0.67607,
+   0.62826,
+   0.70193,
+   0.70723,
+   0.62924,
+   0.6063,
+   0.63716,
+   0.61685,
+   0.63768,
+   0.61479,
+   0.56674,
+   0.55186,
+   0.61274,
+   0.57968,
+   0.58586,
+   0.51204,
+   0.48947,
+   0.48531,
+   0.43871,
+   0.39752,
+   0.36788,
+   0.44935,
+   0.48013,
+   0.45228,
+   0.31476
+  ],
+  "per_position_no_atg": [
+   0.17407,
+   0.20566,
+   0.15849,
+   0.17402,
+   0.20765,
+   0.18221,
+   0.18747,
+   0.18337,
+   0.18523,
+   0.17906,
+   0.18168,
+   0.18097,
+   0.19627,
+   0.20205,
+   0.199,
+   0.20573,
+   0.19425,
+   0.19963,
+   0.21849,
+   0.20377,
+   0.20964,
+   0.20738,
+   0.1954,
+   0.19406,
+   0.22992,
+   0.23249,
+   0.23088,
+   0.22788,
+   0.2318,
+   0.22582,
+   0.24623,
+   0.24287,
+   0.26025,
+   0.24944,
+   0.23156,
+   0.23937,
+   0.24704,
+   0.2385,
+   0.24562,
+   0.2362,
+   0.2203,
+   0.21235,
+   0.20015,
+   0.21032,
+   0.22476,
+   0.23069,
+   0.25708,
+   0.34916,
+   0.2777,
+   0.23161
+  ]
+ },
+ "fig5_baseline_coefficients": {
+  "source": "results/baseline_coefficients.csv"
+ },
+ "seconds": 43.5
+}
