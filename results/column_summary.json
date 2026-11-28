@@ -1,0 +1,5968 @@
+{
+ "generated": "2026-11-28 20:45",
+ "files": [
+  {
+   "file": "GSM3130435_egfp_unmod_1.csv.gz",
+   "bytes_compressed": 63726742,
+   "n_rows": 326033,
+   "n_columns": 33,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "total_reads",
+    "total",
+    "r0",
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "rl"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "120605",
+      "61896"
+     ],
+     "min": 0.0,
+     "max": 326032.0,
+     "mean": 163016.0
+    },
+    "utr": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 326033,
+     "len_min": 50,
+     "len_max": 50,
+     "examples": [
+      "CCACTCGATTAACATGTTAACAACATACTCGTCCGGCCGATCAGCGGCTA",
+      "GAACGGATAGAAATCGTAGCCTGAAGAACCGGGAGTACCGGGGACGACGT"
+     ],
+     "alphabet": "ACGT"
+    },
+    "0": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000136547175002",
+      "9.445999808e-07"
+     ],
+     "min": 0.0,
+     "max": 0.000136547175002,
+     "mean": 3.0671741817545533e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "1": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000109003644513",
+      "9.13074006692e-07"
+     ],
+     "min": 0.0,
+     "max": 0.000109003644513,
+     "mean": 3.0671741817544542e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "2": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "5.71704269742e-05",
+      "1.45600359758e-06"
+     ],
+     "min": 0.0,
+     "max": 6.47475885535e-05,
+     "mean": 3.067174181754531e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "3": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "3.31859768332e-05",
+      "1.93734351242e-06"
+     ],
+     "min": 0.0,
+     "max": 5.11602194207e-05,
+     "mean": 3.067174181754561e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "4": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.53348027654e-05",
+      "4.16023040323e-06"
+     ],
+     "min": 0.0,
+     "max": 3.76839474898e-05,
+     "mean": 3.0671741817545915e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "5": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.55712686157e-05",
+      "4.20304165719e-06"
+     ],
+     "min": 0.0,
+     "max": 3.97087364184e-05,
+     "mean": 3.067174181754642e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "6": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "9.41512827843e-06",
+      "6.50434434502e-06"
+     ],
+     "min": 0.0,
+     "max": 4.39133082299e-05,
+     "mean": 3.067174181754544e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "7": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "9.18694538378e-06",
+      "4.9085484361e-06"
+     ],
+     "min": 0.0,
+     "max": 3.72121036845e-05,
+     "mean": 3.0671741817546232e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "8": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "8.32486330446e-06",
+      "5.317643961e-06"
+     ],
+     "min": 0.0,
+     "max": 3.47297160763e-05,
+     "mean": 3.067174181754717e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "9": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "8.92429670431e-06",
+      "4.53975093219e-06"
+     ],
+     "min": 0.0,
+     "max": 3.81028667984e-05,
+     "mean": 3.0671741817546834e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "10": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.53892435091e-05",
+      "4.55352958624e-06"
+     ],
+     "min": 0.0,
+     "max": 3.82412160622e-05,
+     "mean": 3.067174181754609e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "11": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.53892435091e-05",
+      "4.55352958624e-06"
+     ],
+     "min": 0.0,
+     "max": 3.82412160622e-05,
+     "mean": 3.067174181754609e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "12": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.27647917564e-05",
+      "5.58760695751e-06"
+     ],
+     "min": 0.0,
+     "max": 3.68974735298e-05,
+     "mean": 3.067174181754626e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "13": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.66042185264e-05",
+      "5.76264054738e-06"
+     ],
+     "min": 0.0,
+     "max": 3.33061089264e-05,
+     "mean": 3.06717418175467e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "total_reads": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 7,
+     "examples": [
+      "12126.0",
+      "1324.0"
+     ],
+     "min": 5.0,
+     "max": 12126.0,
+     "mean": 1068.0421644434766
+    },
+    "total": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 12,
+     "len_max": 17,
+     "examples": [
+      "0.000462812025676",
+      "5.53418875096e-05"
+     ],
+     "min": 1.48571795671e-07,
+     "max": 0.000462812025676,
+     "mean": 4.294043854456473e-05,
+     "alphabet": "-.0123456789e"
+    },
+    "r0": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.295038087662",
+      "0.0170684453189"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06611396293803744,
+     "alphabet": ".0123456789"
+    },
+    "r1": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.235524658967",
+      "0.0164987868643"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06630457823246383,
+     "alphabet": ".0123456789"
+    },
+    "r2": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.123528395553",
+      "0.0263092507881"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06889266519018322,
+     "alphabet": ".0123456789"
+    },
+    "r3": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0717050875779",
+      "0.0350068203237"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06976549194960201,
+     "alphabet": ".0123456789"
+    },
+    "r4": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0331339764627",
+      "0.0751732655037"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07284662009161562,
+     "alphabet": ".0123456789"
+    },
+    "r5": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0336449092759",
+      "0.0759468432741"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07368356653495972,
+     "alphabet": ".0123456789"
+    },
+    "r6": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0203433094995",
+      "0.117530222364"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07561311093357236,
+     "alphabet": ".0123456789"
+    },
+    "r7": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0198502737053",
+      "0.0886949950026"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07426857651155423,
+     "alphabet": ".0123456789"
+    },
+    "r8": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0179875691266",
+      "0.0960871448426"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07477700061265703,
+     "alphabet": ".0123456789"
+    },
+    "r9": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0192827675367",
+      "0.0820310100808"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07408757619535067,
+     "alphabet": ".0123456789"
+    },
+    "r10": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0332516068194",
+      "0.0822799834113"
+     ],
+     "min": 0.0,
+     "max": 0.5,
+     "mean": 0.07005442776572064,
+     "alphabet": ".0123456789"
+    },
+    "r11": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0332516068194",
+      "0.0822799834113"
+     ],
+     "min": 0.0,
+     "max": 0.5,
+     "mean": 0.07005442776572064,
+     "alphabet": ".0123456789"
+    },
+    "r12": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0275809422578",
+      "0.100965240055"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0728142967973689,
+     "alphabet": ".0123456789"
+    },
+    "r13": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.035876808737",
+      "0.10412800876"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0707236984811942,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 326033,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 14,
+     "examples": [
+      "3.03993899561",
+      "7.82380160321"
+     ],
+     "min": 0.0,
+     "max": 13.0,
+     "mean": 6.449387015402216,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 7.7
+  },
+  {
+   "file": "GSM3130436_egfp_unmod_2.csv.gz",
+   "bytes_compressed": 32042743,
+   "n_rows": 351575,
+   "n_columns": 28,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "010",
+    "011",
+    "total",
+    "r_00",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "r_010",
+    "r_011",
+    "rl"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 351574.0,
+     "mean": 175787.0
+    },
+    "utr": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 351575,
+     "len_min": 59,
+     "len_max": 59,
+     "examples": [
+      "CCTTATCAGACGACGGAATCCGGGGAAATCTGGTATCTTAAGTTACAAACATGGGCGAA",
+      "GACTTAGAGACGTTACCTTAGCAAGTGCCCGTCGCCATCACGCCAAGTTTATGGGCGAA"
+     ],
+     "alphabet": "ACGT"
+    },
+    "00": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "4.0",
+      "22.0"
+     ],
+     "min": 0.0,
+     "max": 590.0,
+     "mean": 15.16326530612245
+    },
+    "01": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "19.0"
+     ],
+     "min": 0.0,
+     "max": 1039.0,
+     "mean": 19.916271065917655
+    },
+    "02": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "15.0"
+     ],
+     "min": 0.0,
+     "max": 512.0,
+     "mean": 16.235656687762212
+    },
+    "03": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "30.0"
+     ],
+     "min": 0.0,
+     "max": 340.0,
+     "mean": 19.406576121737892
+    },
+    "04": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "2.0",
+      "49.0"
+     ],
+     "min": 0.0,
+     "max": 278.0,
+     "mean": 21.532438313304414
+    },
+    "05": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "57.0"
+     ],
+     "min": 0.0,
+     "max": 374.0,
+     "mean": 22.813152243475788
+    },
+    "06": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "2.0",
+      "48.0"
+     ],
+     "min": 0.0,
+     "max": 336.0,
+     "mean": 20.16095569935291
+    },
+    "07": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "46.0"
+     ],
+     "min": 0.0,
+     "max": 314.0,
+     "mean": 18.983775865746995
+    },
+    "08": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "29.0"
+     ],
+     "min": 0.0,
+     "max": 362.0,
+     "mean": 21.229535660954276
+    },
+    "09": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "37.0"
+     ],
+     "min": 0.0,
+     "max": 238.0,
+     "mean": 17.243578183886797
+    },
+    "010": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "39.0"
+     ],
+     "min": 0.0,
+     "max": 239.0,
+     "mean": 17.921456303775866
+    },
+    "011": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "31.0"
+     ],
+     "min": 0.0,
+     "max": 250.0,
+     "mean": 18.072499466685628
+    },
+    "total": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "8.0",
+      "422.0"
+     ],
+     "min": 2.0,
+     "max": 2802.0,
+     "mean": 228.67916091872289
+    },
+    "r_00": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.5",
+      "0.0521327014218"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07110101497752863,
+     "alphabet": ".0123456789"
+    },
+    "r_01": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0450236966825"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08813622834418315,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0355450236967"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07224283674255345,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0710900473934"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08602256328961051,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.25",
+      "0.116113744076"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09227292669741458,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.135071090047"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09720811067777278,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.25",
+      "0.113744075829"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08784952167514531,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.109004739336"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08406596165037689,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0687203791469"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09087372309632666,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0876777251185"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07505312433546914,
+     "alphabet": ".0123456789"
+    },
+    "r_010": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0924170616114"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07770920685298839,
+     "alphabet": ".0123456789"
+    },
+    "r_011": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0734597156398"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07746478166064628,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 351575,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "2.5",
+      "6.15165876777"
+     ],
+     "min": 0.0,
+     "max": 12.0,
+     "mean": 5.648227272580465,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 5.2
+  },
+  {
+   "file": "GSM3130437_egfp_pseudo_1.csv.gz",
+   "bytes_compressed": 61776248,
+   "n_rows": 333977,
+   "n_columns": 43,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "010",
+    "011",
+    "012",
+    "total",
+    "r_00",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "r_010",
+    "r_011",
+    "r_012",
+    "rl",
+    "r00",
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r010",
+    "r011",
+    "r012"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 333976.0,
+     "mean": 166988.0
+    },
+    "utr": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 333977,
+     "len_min": 59,
+     "len_max": 59,
+     "examples": [
+      "GTGATCAGCTCCTGATCCACGCGTTTAAGCAAAGTAGGTGAAGCTCGATCATGGGCGAA",
+      "CGGGACGAACGGCATGTCTCGGCGTCTCAATCTCACCATAGCGTTAGAAAATGGGCGAA"
+     ],
+     "alphabet": "ACGT"
+    },
+    "00": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000103425799514",
+      "2.95869824481e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000267183315412,
+     "mean": 2.994218164723985e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "01": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000105654103586",
+      "4.26493629154e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000143456947988,
+     "mean": 2.9942181647239615e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "02": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000132593778528",
+      "8.33923135399e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000132593778528,
+     "mean": 2.9942181647242846e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "03": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.00016375797254",
+      "4.75190545316e-06"
+     ],
+     "min": 0.0,
+     "max": 0.00016375797254,
+     "mean": 2.9942181647233224e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "04": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000151426683694",
+      "2.21207638863e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000151426683694,
+     "mean": 2.9942181647240902e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "05": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000191587889776",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 0.000191587889776,
+     "mean": 2.9942181647240928e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "06": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000152294230683",
+      "3.54172629495e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000152294230683,
+     "mean": 2.99421816472392e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "07": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000116948370484",
+      "3.30763068035e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000116948370484,
+     "mean": 2.9942181647237023e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "08": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000115429130568",
+      "3.60403183041e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000115429130568,
+     "mean": 2.994218164723957e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "09": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "9.25679178858e-05",
+      "4.30548455283e-06"
+     ],
+     "min": 0.0,
+     "max": 9.25679178858e-05,
+     "mean": 2.994218164723837e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "010": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000103251197397",
+      "3.67660050079e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000103251197397,
+     "mean": 2.9942181647239242e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "011": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "9.20821302082e-05",
+      "3.7972012457e-06"
+     ],
+     "min": 0.0,
+     "max": 9.20821302082e-05,
+     "mean": 2.9942181647241343e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "012": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "7.64788438463e-05",
+      "3.09630946746e-06"
+     ],
+     "min": 0.0,
+     "max": 7.64788438463e-05,
+     "mean": 2.9942181647238217e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "total": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 12,
+     "len_max": 17,
+     "examples": [
+      "0.00159749804871",
+      "4.78558323046e-05"
+     ],
+     "min": 1.93860740525e-07,
+     "max": 0.00159749804871,
+     "mean": 3.892483614141083e-05,
+     "alphabet": "-.0123456789e"
+    },
+    "r_00": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0557249792071",
+      "0.0539906103286"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06563494985154147,
+     "alphabet": ".0123456789"
+    },
+    "r_01": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0755475464375",
+      "0.103286384977"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08624499723223043,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.077141668977",
+      "0.164319248826"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06899942116416807,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0931522040477",
+      "0.0915492957746"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06746115739002803,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.1043803715",
+      "0.0516431924883"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08093815281192525,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.125034654838",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07797066757345056,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0953701136679",
+      "0.075117370892"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0772504993263738,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0686165788744",
+      "0.0657276995305"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07372031632597602,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0799140560022",
+      "0.0845070422535"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08643850771343933,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0566260049903",
+      "0.0892018779343"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07528614253788962,
+     "alphabet": ".0123456789"
+    },
+    "r_010": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0700720820627",
+      "0.0845070422535"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08568566122940272,
+     "alphabet": ".0123456789"
+    },
+    "r_011": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0470612697533",
+      "0.0657276995305"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06809370544674746,
+     "alphabet": ".0123456789"
+    },
+    "r_012": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0513584696424",
+      "0.0704225352113"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08627582139684054,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 14,
+     "examples": [
+      "5.43936302377",
+      "5.59046081585"
+     ],
+     "min": 0.0,
+     "max": 12.0,
+     "mean": 6.003371149330537,
+     "alphabet": ".0123456789"
+    },
+    "r00": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0647423635964",
+      "0.0618252384783"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07463831205699631,
+     "alphabet": ".0123456789"
+    },
+    "r01": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0661372348287",
+      "0.0891205123003"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07606373720801335,
+     "alphabet": ".0123456789"
+    },
+    "r02": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0830009017133",
+      "0.174257367439"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0735477803212351,
+     "alphabet": ".0123456789"
+    },
+    "r03": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.102509028209",
+      "0.099296265979"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07352257583750228,
+     "alphabet": ".0123456789"
+    },
+    "r04": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0947899021325",
+      "0.0462237575255"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07400585428033132,
+     "alphabet": ".0123456789"
+    },
+    "r05": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.119929967946",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0750606445353633,
+     "alphabet": ".0123456789"
+    },
+    "r06": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0953329682034",
+      "0.0740082477806"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07724550133395187,
+     "alphabet": ".0123456789"
+    },
+    "r07": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0732072070938",
+      "0.0691165636677"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07818556108661635,
+     "alphabet": ".0123456789"
+    },
+    "r08": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0722561950304",
+      "0.075310190145"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07874767665393825,
+     "alphabet": ".0123456789"
+    },
+    "r09": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0579455592828",
+      "0.0899678126048"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0768482180907205,
+     "alphabet": ".0123456789"
+    },
+    "r010": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0646330663631",
+      "0.0768265919479"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07953112742107442,
+     "alphabet": ".0123456789"
+    },
+    "r011": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0576414664684",
+      "0.0793466765248"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08178339372156299,
+     "alphabet": ".0123456789"
+    },
+    "r012": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0478741391315",
+      "0.0647007756077"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08081961745269448,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 9.7
+  },
+  {
+   "file": "GSM3130438_egfp_pseudo_2.csv.gz",
+   "bytes_compressed": 60271680,
+   "n_rows": 361371,
+   "n_columns": 37,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "010",
+    "total",
+    "r_00",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "r_010",
+    "rl",
+    "r00",
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r010"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 361370.0,
+     "mean": 180685.0
+    },
+    "utr": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 361371,
+     "len_min": 59,
+     "len_max": 59,
+     "examples": [
+      "TCCACGGTCCGCCCGGACTACCAGCCATCCAACGGTCTCCCCGGTAGTACATGGGCGAA",
+      "CCCAGCGCCTTATGATTACGACTCGAACAGTCATACGCATAATACTTACAATGGGCGAA"
+     ],
+     "alphabet": "ACGT"
+    },
+    "00": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.38172121011e-06",
+      "1.84229494682e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000235813753192,
+     "mean": 2.7672392084589507e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "01": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.02950082398e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000124701550629,
+     "mean": 2.767239208459054e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "02": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "1.35817526437e-06"
+     ],
+     "min": 0.0,
+     "max": 7.00430386339e-05,
+     "mean": 2.767239208459329e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "03": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "5.95669837682e-07",
+      "2.58123596329e-06"
+     ],
+     "min": 0.0,
+     "max": 5.2418945716e-05,
+     "mean": 2.767239208459057e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "04": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "7.06029580874e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000142088453151,
+     "mean": 2.7672392084589312e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "05": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "5.77721466536e-06"
+     ],
+     "min": 0.0,
+     "max": 6.61391472034e-05,
+     "mean": 2.7672392084588567e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "06": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "6.74710189972e-06"
+     ],
+     "min": 0.0,
+     "max": 8.65389156703e-05,
+     "mean": 2.767239208459434e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "07": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "3.64575916715e-06"
+     ],
+     "min": 0.0,
+     "max": 5.49008439289e-05,
+     "mean": 2.7672392084590337e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "08": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "5.7440518385e-06"
+     ],
+     "min": 0.0,
+     "max": 6.5534409612e-05,
+     "mean": 2.7672392084587516e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "09": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.77268527915e-06"
+     ],
+     "min": 0.0,
+     "max": 6.48808355321e-05,
+     "mean": 2.767239208458643e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "010": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "1.13833632147e-06",
+      "5.9762656877e-06"
+     ],
+     "min": 0.0,
+     "max": 8.62289763511e-05,
+     "mean": 2.767239208459463e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "total": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 11,
+     "len_max": 17,
+     "examples": [
+      "3.11572736926e-06",
+      "4.55345813448e-05"
+     ],
+     "min": 3.53014790437e-07,
+     "max": 0.000600510059809,
+     "mean": 3.043963129304799e-05,
+     "alphabet": "-.0123456789e"
+    },
+    "r_00": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.3",
+      "0.0205128205128"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.05766540592618757,
+     "alphabet": ".0123456789"
+    },
+    "r_01": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0461538461538"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09581721103935549,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0358974358974"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.10957118638707398,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.3",
+      "0.0666666666667"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.1040102747913511,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.205128205128"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.11440632523239962,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.148717948718"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.10302836732252821,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.117948717949"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0742148726378167,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0871794871795"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.10370109031184847,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.112820512821"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0811081724955728,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0512820512821"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08080374615436711,
+     "alphabet": ".0123456789"
+    },
+    "r_010": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.4",
+      "0.107692307692"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07567334770149207,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "4.95776540754",
+      "6.110553861"
+     ],
+     "min": 0.0,
+     "max": 12.0,
+     "mean": 5.170943865498383,
+     "alphabet": ".0123456789"
+    },
+    "r00": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.443466660063",
+      "0.0404592486064"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09040926513781776,
+     "alphabet": ".0123456789"
+    },
+    "r01": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.044570538787"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09160590567947521,
+     "alphabet": ".0123456789"
+    },
+    "r02": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0298273361533"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09292639083924238,
+     "alphabet": ".0123456789"
+    },
+    "r03": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.19118163019",
+      "0.0566873766499"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09074412567160088,
+     "alphabet": ".0123456789"
+    },
+    "r04": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.15505349122"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08959907827608185,
+     "alphabet": ".0123456789"
+    },
+    "r05": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.126875321893"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08973058181957504,
+     "alphabet": ".0123456789"
+    },
+    "r06": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.148175336205"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08870403553577962,
+     "alphabet": ".0123456789"
+    },
+    "r07": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0800657227866"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09600415658669417,
+     "alphabet": ".0123456789"
+    },
+    "r08": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.126147022084"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08876591281812136,
+     "alphabet": ".0123456789"
+    },
+    "r09": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0608918583912"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09276786819014302,
+     "alphabet": ".0123456789"
+    },
+    "r010": {
+     "n_present": 361371,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.365351709748",
+      "0.131246747224"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08874267944546882,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 8.9
+  },
+  {
+   "file": "GSM3130439_egfp_m1pseudo_1.csv.gz",
+   "bytes_compressed": 59232988,
+   "n_rows": 333977,
+   "n_columns": 42,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "010",
+    "011",
+    "012",
+    "total",
+    "r_00",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "r_010",
+    "r_011",
+    "r_012",
+    "rl",
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r010",
+    "r011",
+    "r012"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 333976.0,
+     "mean": 166988.0
+    },
+    "utr": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 333977,
+     "len_min": 59,
+     "len_max": 59,
+     "examples": [
+      "GTGATCAGCTCCTGATCCACGCGTTTAAGCAAAGTAGGTGAAGCTCGATCATGGGCGAA",
+      "CGGGACGAACGGCATGTCTCGGCGTCTCAATCTCACCATAGCGTTAGAAAATGGGCGAA"
+     ],
+     "alphabet": "ACGT"
+    },
+    "00": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "804.0",
+      "23.0"
+     ],
+     "min": 0.0,
+     "max": 2077.0,
+     "mean": 23.27612081071451
+    },
+    "01": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000105654103586",
+      "4.26493629154e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000143456947988,
+     "mean": 2.9942181647239615e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "02": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000132593778528",
+      "8.33923135399e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000132593778528,
+     "mean": 2.9942181647242846e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "03": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.00016375797254",
+      "4.75190545316e-06"
+     ],
+     "min": 0.0,
+     "max": 0.00016375797254,
+     "mean": 2.9942181647233224e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "04": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000151426683694",
+      "2.21207638863e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000151426683694,
+     "mean": 2.9942181647240902e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "05": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000191587889776",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 0.000191587889776,
+     "mean": 2.9942181647240928e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "06": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000152294230683",
+      "3.54172629495e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000152294230683,
+     "mean": 2.99421816472392e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "07": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000116948370484",
+      "3.30763068035e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000116948370484,
+     "mean": 2.9942181647237023e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "08": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000115429130568",
+      "3.60403183041e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000115429130568,
+     "mean": 2.994218164723957e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "09": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "9.25679178858e-05",
+      "4.30548455283e-06"
+     ],
+     "min": 0.0,
+     "max": 9.25679178858e-05,
+     "mean": 2.994218164723837e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "010": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.000103251197397",
+      "3.67660050079e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000103251197397,
+     "mean": 2.9942181647239242e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "011": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "9.20821302082e-05",
+      "3.7972012457e-06"
+     ],
+     "min": 0.0,
+     "max": 9.20821302082e-05,
+     "mean": 2.9942181647241343e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "012": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "7.64788438463e-05",
+      "3.09630946746e-06"
+     ],
+     "min": 0.0,
+     "max": 7.64788438463e-05,
+     "mean": 2.9942181647238217e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "total": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.00159972635278",
+      "4.91620703514e-05"
+     ],
+     "min": 0.0,
+     "max": 0.00159972635278,
+     "mean": 3.892483614141094e-05,
+     "alphabet": "-.0123456789e"
+    },
+    "r_00": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0557249792071",
+      "0.0539906103286"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06563494985154147,
+     "alphabet": ".0123456789"
+    },
+    "r_01": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0755475464375",
+      "0.103286384977"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08624499723223043,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.077141668977",
+      "0.164319248826"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06899942116416807,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0931522040477",
+      "0.0915492957746"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06746115739002803,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.1043803715",
+      "0.0516431924883"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08093815281192525,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.125034654838",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07797066757345056,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0953701136679",
+      "0.075117370892"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0772504993263738,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0686165788744",
+      "0.0657276995305"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07372031632597602,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0799140560022",
+      "0.0845070422535"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08643850771343933,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0566260049903",
+      "0.0892018779343"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07528614253788962,
+     "alphabet": ".0123456789"
+    },
+    "r_010": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0700720820627",
+      "0.0845070422535"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08568566122940272,
+     "alphabet": ".0123456789"
+    },
+    "r_011": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0470612697533",
+      "0.0657276995305"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06809370544674746,
+     "alphabet": ".0123456789"
+    },
+    "r_012": {
+     "n_present": 333977,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0513584696424",
+      "0.0704225352113"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08627582139684054,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 14,
+     "examples": [
+      "5.43178638121",
+      "5.44192206302"
+     ],
+     "min": 0.5,
+     "max": 12.0,
+     "mean": 6.041993834351204,
+     "alphabet": ".0123456789"
+    },
+    "r01": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0660451104041",
+      "0.0867525769575"
+     ],
+     "min": 0.0,
+     "max": 0.5,
+     "mean": 0.07245398518628375,
+     "alphabet": ".0123456789"
+    },
+    "r02": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0828852874103",
+      "0.169627342673"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07415305575661037,
+     "alphabet": ".0123456789"
+    },
+    "r03": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.102366240485",
+      "0.0966579604806"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07390340021998174,
+     "alphabet": ".0123456789"
+    },
+    "r04": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0946578665975",
+      "0.0449955905603"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07436057233898438,
+     "alphabet": ".0123456789"
+    },
+    "r05": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.119762914103",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07543693484249726,
+     "alphabet": ".0123456789"
+    },
+    "r06": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0952001762163",
+      "0.0720418458709"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07776521665196102,
+     "alphabet": ".0123456789"
+    },
+    "r07": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.073105234705",
+      "0.0672801339877"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07872797695940159,
+     "alphabet": ".0123456789"
+    },
+    "r08": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0721555473332",
+      "0.073309195578"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07932806781663852,
+     "alphabet": ".0123456789"
+    },
+    "r09": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0578648452748",
+      "0.0875773644612"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07741173548649602,
+     "alphabet": ".0123456789"
+    },
+    "r010": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0645430371373",
+      "0.0747853065283"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08010145534734286,
+     "alphabet": ".0123456789"
+    },
+    "r011": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0575611760399",
+      "0.0772384323638"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08240647442331059,
+     "alphabet": ".0123456789"
+    },
+    "r012": {
+     "n_present": 332586,
+     "n_missing": 1391,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0478074538894",
+      "0.0629816735815"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08149713978420793,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 9.3
+  },
+  {
+   "file": "GSM3130440_egfp_m1pseudo_2.csv.gz",
+   "bytes_compressed": 77167673,
+   "n_rows": 358569,
+   "n_columns": 45,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "total",
+    "r_00",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "r_10",
+    "r_11",
+    "r_12",
+    "r_13",
+    "rl",
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 358568.0,
+     "mean": 179284.0
+    },
+    "utr": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 358569,
+     "len_min": 54,
+     "len_max": 54,
+     "examples": [
+      "CCGGGAAGCTCACAGGCAAGACCGTCAGACCGACGGCCCGGTTGGGATTGATGG",
+      "AGATCACGAGGGTAAAGCGGCTATTAGTATGTACGGCGAGCTACAGTATAATGG"
+     ],
+     "alphabet": "ACGT"
+    },
+    "00": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "2.0",
+      "35.0"
+     ],
+     "min": 0.0,
+     "max": 1241.0,
+     "mean": 20.14673884245431
+    },
+    "01": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 0.000232205156087,
+     "mean": 2.7888635102311317e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "02": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "4.47397695327e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000197494125508,
+     "mean": 2.7888635102305654e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "03": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "3.95952061567e-06"
+     ],
+     "min": 0.0,
+     "max": 0.000156487140854,
+     "mean": 2.7888635102307196e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "04": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "6.05475877259e-06"
+     ],
+     "min": 0.0,
+     "max": 7.75474873566e-05,
+     "mean": 2.7888635102309334e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "05": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "3.24418473878e-06"
+     ],
+     "min": 0.0,
+     "max": 6.75271045627e-05,
+     "mean": 2.7888635102309923e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "06": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.09306487373e-06"
+     ],
+     "min": 0.0,
+     "max": 9.05831964798e-05,
+     "mean": 2.788863510231282e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "07": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "1.42240355425e-06"
+     ],
+     "min": 0.0,
+     "max": 7.84908143118e-05,
+     "mean": 2.7888635102308987e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "08": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.21807708798e-06"
+     ],
+     "min": 0.0,
+     "max": 8.7336785339e-05,
+     "mean": 2.7888635102308327e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "09": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "9.75496095507e-07"
+     ],
+     "min": 0.0,
+     "max": 8.33352378733e-05,
+     "mean": 2.7888635102307602e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "10": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "1.09987337315e-06"
+     ],
+     "min": 0.0,
+     "max": 8.32761268242e-05,
+     "mean": 2.7888635102308835e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "11": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.83944998184e-06"
+     ],
+     "min": 0.0,
+     "max": 8.4181340638e-05,
+     "mean": 2.788863510231516e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "12": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.69935100853e-06"
+     ],
+     "min": 0.0,
+     "max": 7.22076394783e-05,
+     "mean": 2.788863510230986e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "13": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "2.55167708977e-06"
+     ],
+     "min": 0.0,
+     "max": 5.13337391e-05,
+     "mean": 2.78886351023042e-06,
+     "alphabet": "-.0123456789e"
+    },
+    "total": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "3.36318341451e-05"
+     ],
+     "min": 0.0,
+     "max": 0.000848688320608,
+     "mean": 3.625522563300226e-05,
+     "alphabet": "-.0123456789e"
+    },
+    "r_00": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "1.0",
+      "0.147058823529"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08575965674375396,
+     "alphabet": ".0123456789"
+    },
+    "r_01": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 17,
+     "examples": [
+      "0.0",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.030715898009891496,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0588235294118"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.04405232760888862,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0966386554622"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06905492098355832,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.109243697479"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.05142543242671045,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.113445378151"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09171732039422903,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0756302521008"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0903564064740125,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.046218487395"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08215475488874889,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.100840336134"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.11482701236886327,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0294117647059"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07659496243630427,
+     "alphabet": ".0123456789"
+    },
+    "r_10": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0294117647059"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07099355743317193,
+     "alphabet": ".0123456789"
+    },
+    "r_11": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0714285714286"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06713208865347974,
+     "alphabet": ".0123456789"
+    },
+    "r_12": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0504201680672"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.05189283801777134,
+     "alphabet": ".0123456789"
+    },
+    "r_13": {
+     "n_present": 358569,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0714285714286"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07332282356062853,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "6.49932855574",
+      "5.37210409943"
+     ],
+     "min": 0.0,
+     "max": 12.0,
+     "mean": 5.604677031362839,
+     "alphabet": ".0123456789"
+    },
+    "r01": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08013427645484725,
+     "alphabet": ".0123456789"
+    },
+    "r02": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0608373122026",
+      "0.133028039267"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08036795050541871,
+     "alphabet": ".0123456789"
+    },
+    "r03": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0573531311562",
+      "0.117731331529"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07890411561022488,
+     "alphabet": ".0123456789"
+    },
+    "r04": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.180030584906"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07653764262836556,
+     "alphabet": ".0123456789"
+    },
+    "r05": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0514669749459",
+      "0.0964617250664"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07675730987560977,
+     "alphabet": ".0123456789"
+    },
+    "r06": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0774787383819",
+      "0.062234633553"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07400569946611903,
+     "alphabet": ".0123456789"
+    },
+    "r07": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.147701772048",
+      "0.0422933684828"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07485586204124939,
+     "alphabet": ".0123456789"
+    },
+    "r08": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.149550762427",
+      "0.0659517134394"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07768638688422935,
+     "alphabet": ".0123456789"
+    },
+    "r09": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.119383503807",
+      "0.0290051411202"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0750288273756152,
+     "alphabet": ".0123456789"
+    },
+    "r10": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0972147852236",
+      "0.0327033419708"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0770812613934398,
+     "alphabet": ".0123456789"
+    },
+    "r11": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.103341074802",
+      "0.0844274495881"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0767358471037584,
+     "alphabet": ".0123456789"
+    },
+    "r12": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0642352895624",
+      "0.0802617840255"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07601104115457577,
+     "alphabet": ".0123456789"
+    },
+    "r13": {
+     "n_present": 356767,
+     "n_missing": 1802,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0714366554439",
+      "0.0758708870519"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07589377950654698,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 11.9
+  },
+  {
+   "file": "GSM3130441_mcherry_1.csv.gz",
+   "bytes_compressed": 24682596,
+   "n_rows": 269114,
+   "n_columns": 24,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "total",
+    "r_00",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "rl"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 363028.0,
+     "mean": 145178.33686839035
+    },
+    "utr": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 269114,
+     "len_min": 50,
+     "len_max": 50,
+     "examples": [
+      "ACCGGACTCGCGTTCCTAACCAAAGTGGGCCGGATTATGTAGGAACGCGG",
+      "CCATTGGGGCTCTCGTTACGTCCAGGCTAAATTTTCTAACTAGCTGTATC"
+     ],
+     "alphabet": "ACGT"
+    },
+    "00": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "2.0",
+      "74.0"
+     ],
+     "min": 0.0,
+     "max": 1595.0,
+     "mean": 93.55995600377535
+    },
+    "01": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "31.0"
+     ],
+     "min": 0.0,
+     "max": 1125.0,
+     "mean": 68.79858721582676
+    },
+    "02": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "61.0"
+     ],
+     "min": 0.0,
+     "max": 1020.0,
+     "mean": 76.45193115185386
+    },
+    "03": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "54.0"
+     ],
+     "min": 0.0,
+     "max": 1140.0,
+     "mean": 75.19739218323834
+    },
+    "04": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "30.0"
+     ],
+     "min": 0.0,
+     "max": 1349.0,
+     "mean": 70.48687545055256
+    },
+    "05": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "68.0"
+     ],
+     "min": 0.0,
+     "max": 1884.0,
+     "mean": 87.75743365265278
+    },
+    "06": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "97.0"
+     ],
+     "min": 0.0,
+     "max": 1640.0,
+     "mean": 90.96733354637811
+    },
+    "07": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "83.0"
+     ],
+     "min": 0.0,
+     "max": 1223.0,
+     "mean": 80.86384580512347
+    },
+    "08": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "91.0"
+     ],
+     "min": 0.0,
+     "max": 1060.0,
+     "mean": 65.64198443782189
+    },
+    "09": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "58.0"
+     ],
+     "min": 0.0,
+     "max": 963.0,
+     "mean": 67.15226260989766
+    },
+    "total": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 7,
+     "examples": [
+      "2.0",
+      "647.0"
+     ],
+     "min": 2.0,
+     "max": 12699.0,
+     "mean": 776.8776020571207
+    },
+    "r_00": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "1.0",
+      "0.114374034003"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.1207614355730964,
+     "alphabet": ".0123456789"
+    },
+    "r_01": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.047913446677"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08693618521662999,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0942812982998"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.098079755470876,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0",
+      "0.0834621329212"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09697993324142705,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0463678516229"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09014347192367331,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.105100463679"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.11233394404699444,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.149922720247"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.11600588991095752,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.12828438949"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.10648607355588323,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.140649149923"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08480035597625615,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0896445131376"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08747295508421764,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 269114,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 14,
+     "examples": [
+      "0.0",
+      "5.10664605873"
+     ],
+     "min": 0.0,
+     "max": 11.0,
+     "mean": 4.578322311905638,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 3.9
+  },
+  {
+   "file": "GSM3130442_mcherry_2.csv.gz",
+   "bytes_compressed": 19496310,
+   "n_rows": 212722,
+   "n_columns": 22,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "total",
+    "r_01",
+    "r_02",
+    "r_03",
+    "r_04",
+    "r_05",
+    "r_06",
+    "r_07",
+    "r_08",
+    "r_09",
+    "rl"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 282437.0,
+     "mean": 111570.82307894812
+    },
+    "utr": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 212722,
+     "len_min": 50,
+     "len_max": 50,
+     "examples": [
+      "AACAAGCCTATAAGCGACTGAATCTAGGTAATCCATATTGAGATACACAG",
+      "TGGCGCGTTAGGGCTTGTCGAATATAAGCGCGTCAGATTCCACTAAAACA"
+     ],
+     "alphabet": "ACGT"
+    },
+    "01": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "2.0",
+      "43.0"
+     ],
+     "min": 0.0,
+     "max": 1335.0,
+     "mean": 90.78641137258958
+    },
+    "02": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "56.0"
+     ],
+     "min": 0.0,
+     "max": 1635.0,
+     "mean": 101.86250129276709
+    },
+    "03": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "40.0"
+     ],
+     "min": 0.0,
+     "max": 1500.0,
+     "mean": 118.19659461644775
+    },
+    "04": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "41.0"
+     ],
+     "min": 0.0,
+     "max": 1507.0,
+     "mean": 107.76997207623094
+    },
+    "05": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "0.0",
+      "6.0"
+     ],
+     "min": 0.0,
+     "max": 497.0,
+     "mean": 29.56224555993268
+    },
+    "06": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "50.0"
+     ],
+     "min": 0.0,
+     "max": 1975.0,
+     "mean": 105.3414973533532
+    },
+    "07": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "39.0"
+     ],
+     "min": 0.0,
+     "max": 1718.0,
+     "mean": 102.19921775838888
+    },
+    "08": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "26.0"
+     ],
+     "min": 0.0,
+     "max": 1132.0,
+     "mean": 80.45157059448482
+    },
+    "09": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 6,
+     "examples": [
+      "0.0",
+      "28.0"
+     ],
+     "min": 0.0,
+     "max": 1307.0,
+     "mean": 94.16169930707684
+    },
+    "total": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 7,
+     "examples": [
+      "2.0",
+      "329.0"
+     ],
+     "min": 2.0,
+     "max": 12556.0,
+     "mean": 830.3317099312718
+    },
+    "r_01": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "1.0",
+      "0.130699088146"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.10722323339197401,
+     "alphabet": ".0123456789"
+    },
+    "r_02": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.170212765957"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.12034139396169652,
+     "alphabet": ".0123456789"
+    },
+    "r_03": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0",
+      "0.121580547112"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.14070459978499436,
+     "alphabet": ".0123456789"
+    },
+    "r_04": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0",
+      "0.12462006079"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.12706026749878224,
+     "alphabet": ".0123456789"
+    },
+    "r_05": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0182370820669"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.04161163791337435,
+     "alphabet": ".0123456789"
+    },
+    "r_06": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0",
+      "0.151975683891"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.12792982799278235,
+     "alphabet": ".0123456789"
+    },
+    "r_07": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0",
+      "0.118541033435"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.12159731138418749,
+     "alphabet": ".0123456789"
+    },
+    "r_08": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0",
+      "0.0790273556231"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.09876669214309516,
+     "alphabet": ".0123456789"
+    },
+    "r_09": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0",
+      "0.0851063829787"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.11476503592912189,
+     "alphabet": ".0123456789"
+    },
+    "rl": {
+     "n_present": 212722,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 14,
+     "examples": [
+      "0.0",
+      "3.65045592705"
+     ],
+     "min": 0.0,
+     "max": 9.0,
+     "mean": 4.0428631243143,
+     "alphabet": ".0123456789"
+    }
+   },
+   "seconds": 3.0
+  },
+  {
+   "file": "GSM3130443_designed_library.csv.gz",
+   "bytes_compressed": 17332142,
+   "n_rows": 100017,
+   "n_columns": 42,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "total",
+    "r0",
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r_total",
+    "rl",
+    "id",
+    "info1",
+    "info2",
+    "info3",
+    "info4",
+    "library",
+    "mother",
+    "designed",
+    "match_score"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 5,
+     "examples": [
+      "0",
+      "53012"
+     ],
+     "min": 0.0,
+     "max": 53028.0,
+     "mean": 25362.08690522611
+    },
+    "utr": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 100017,
+     "len_min": 50,
+     "len_max": 50,
+     "examples": [
+      "CCCACCCCGGGCTCTCTCCTGGCCTCCCACCCCCGCGCCCGGCTTCCACC",
+      "CCGGACTCAGCGTCCTGGCTATGGACATCACTCAGTTAAGGTCCCTTACG"
+     ],
+     "alphabet": "ACGT"
+    },
+    "0": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1763",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 2134.0,
+     "mean": 64.92465280902246
+    },
+    "1": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1880",
+      "4"
+     ],
+     "min": 0.0,
+     "max": 2258.0,
+     "mean": 61.07137786576282
+    },
+    "2": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "2154",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 3819.0,
+     "mean": 56.49888518951778
+    },
+    "3": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "2959",
+      "10"
+     ],
+     "min": 0.0,
+     "max": 2959.0,
+     "mean": 76.45246308127618
+    },
+    "4": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "2122",
+      "3"
+     ],
+     "min": 0.0,
+     "max": 2707.0,
+     "mean": 81.66718657828169
+    },
+    "5": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1896",
+      "6"
+     ],
+     "min": 0.0,
+     "max": 2269.0,
+     "mean": 71.96888528950079
+    },
+    "6": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "2618",
+      "16"
+     ],
+     "min": 0.0,
+     "max": 3340.0,
+     "mean": 92.29646960016797
+    },
+    "7": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1899",
+      "16"
+     ],
+     "min": 0.0,
+     "max": 2454.0,
+     "mean": 78.58869992101343
+    },
+    "8": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1007",
+      "14"
+     ],
+     "min": 0.0,
+     "max": 3237.0,
+     "mean": 79.44505434076207
+    },
+    "9": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1075",
+      "5"
+     ],
+     "min": 0.0,
+     "max": 3607.0,
+     "mean": 81.26173550496415
+    },
+    "10": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "720",
+      "14"
+     ],
+     "min": 0.0,
+     "max": 2164.0,
+     "mean": 53.60639691252487
+    },
+    "11": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "897",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 1791.0,
+     "mean": 51.1915674335363
+    },
+    "12": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "810",
+      "3"
+     ],
+     "min": 0.0,
+     "max": 1111.0,
+     "mean": 37.66643670576002
+    },
+    "13": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "846",
+      "9"
+     ],
+     "min": 0.0,
+     "max": 1238.0,
+     "mean": 39.24333863243249
+    },
+    "total": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 5,
+     "examples": [
+      "22646",
+      "100"
+     ],
+     "min": 100.0,
+     "max": 22646.0,
+     "mean": 925.883149864523
+    },
+    "r0": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 15,
+     "examples": [
+      "0.0799735822016",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 0.568140283309,
+     "mean": 0.07327921080314855,
+     "alphabet": ".0123456789"
+    },
+    "r1": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0906617303971",
+      "0.0436284880393"
+     ],
+     "min": 0.0,
+     "max": 0.747299651013,
+     "mean": 0.07314508935755078,
+     "alphabet": ".0123456789"
+    },
+    "r2": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.112281884596",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 0.631177323452,
+     "mean": 0.07279441384624091,
+     "alphabet": ".0123456789"
+    },
+    "r3": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.113987533548",
+      "0.0871277317752"
+     ],
+     "min": 0.0,
+     "max": 0.499251311822,
+     "mean": 0.07257941709369727,
+     "alphabet": ".0123456789"
+    },
+    "r4": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0765247039595",
+      "0.0244693002514"
+     ],
+     "min": 0.0,
+     "max": 0.533051902227,
+     "mean": 0.07410814302194663,
+     "alphabet": ".0123456789"
+    },
+    "r5": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0775885132562",
+      "0.0555334128361"
+     ],
+     "min": 0.0,
+     "max": 0.294928348142,
+     "mean": 0.07243955822901219,
+     "alphabet": ".0123456789"
+    },
+    "r6": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0835388372177",
+      "0.115473620618"
+     ],
+     "min": 0.0,
+     "max": 0.217027813343,
+     "mean": 0.06958890235609531,
+     "alphabet": ".0123456789"
+    },
+    "r7": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0711653735691",
+      "0.135615012409"
+     ],
+     "min": 0.0,
+     "max": 0.257395781679,
+     "mean": 0.06882455480646137,
+     "alphabet": ".0123456789"
+    },
+    "r8": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0373307295351",
+      "0.117384041751"
+     ],
+     "min": 0.0,
+     "max": 0.254630579493,
+     "mean": 0.07111344287871349,
+     "alphabet": ".0123456789"
+    },
+    "r9": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0389606545042",
+      "0.0409856475222"
+     ],
+     "min": 0.0,
+     "max": 0.292005099974,
+     "mean": 0.0701670376679303,
+     "alphabet": ".0123456789"
+    },
+    "r10": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0395566725166",
+      "0.173963969093"
+     ],
+     "min": 0.0,
+     "max": 0.304810577464,
+     "mean": 0.07133606595405524,
+     "alphabet": ".0123456789"
+    },
+    "r11": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0516057255894",
+      "0.0"
+     ],
+     "min": 0.0,
+     "max": 0.250392904896,
+     "mean": 0.07000430995797738,
+     "alphabet": ".0123456789"
+    },
+    "r12": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0633336262209",
+      "0.0530535692739"
+     ],
+     "min": 0.0,
+     "max": 0.320459214563,
+     "mean": 0.07014562715299695,
+     "alphabet": ".0123456789"
+    },
+    "r13": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0634904328887",
+      "0.152765206431"
+     ],
+     "min": 0.0,
+     "max": 0.301525084627,
+     "mean": 0.07047422687417261,
+     "alphabet": ".0123456789"
+    },
+    "r_total": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 11,
+     "len_max": 17,
+     "examples": [
+      "0.00339486339205",
+      "1.50099168518e-05"
+     ],
+     "min": 1.32960395311e-05,
+     "max": 0.00339486339205,
+     "mean": 0.00013997620404531273,
+     "alphabet": "-.0123456789e"
+    },
+    "rl": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 8,
+     "len_max": 14,
+     "examples": [
+      "4.82308169062",
+      "7.26547053381"
+     ],
+     "min": 0.32637645462,
+     "max": 9.87649427367,
+     "mean": 5.74363176923155,
+     "alphabet": ".0123456789"
+    },
+    "id": {
+     "n_present": 46988,
+     "n_missing": 53029,
+     "all_numeric": false,
+     "n_not_numeric": 3022,
+     "len_min": 1,
+     "len_max": 83,
+     "examples": [
+      "NC_000012.12:g.4911352C>T"
+     ],
+     "min": 0.0,
+     "max": 35211.0,
+     "mean": 9169.503093299367
+    },
+    "info1": {
+     "n_present": 46988,
+     "n_missing": 53029,
+     "all_numeric": false,
+     "n_not_numeric": 26657,
+     "len_min": 1,
+     "len_max": 19,
+     "examples": [
+      "rs886049508"
+     ],
+     "min": 0.0,
+     "max": 109874.0,
+     "mean": 685.1308767335747,
+     "alphabet": "-.0123456789EGNSrs"
+    },
+    "info2": {
+     "n_present": 46988,
+     "n_missing": 53029,
+     "all_numeric": false,
+     "n_not_numeric": 26657,
+     "len_min": 1,
+     "len_max": 25,
+     "examples": [
+      "chr12:4911298-4911381"
+     ],
+     "min": 0.0,
+     "max": 153.0,
+     "mean": 21.281416616759866,
+     "alphabet": "-.0123456789:ENSTXchr"
+    },
+    "info3": {
+     "n_present": 46988,
+     "n_missing": 53029,
+     "all_numeric": false,
+     "n_not_numeric": 46988,
+     "len_min": 1,
+     "len_max": 5,
+     "examples": [
+      "snv"
+     ],
+     "distinct": {
+      "-": 43966,
+      "snv": 2903,
+      "del": 107,
+      "indel": 12
+     }
+    },
+    "info4": {
+     "n_present": 46988,
+     "n_missing": 53029,
+     "all_numeric": false,
+     "n_not_numeric": 46988,
+     "len_min": 1,
+     "len_max": 7,
+     "examples": [
+      "normal"
+     ],
+     "distinct": {
+      "-": 43966,
+      "variant": 2155,
+      "normal": 867
+     }
+    },
+    "library": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 100017,
+     "len_min": 3,
+     "len_max": 30,
+     "examples": [
+      "snv",
+      "mcherry"
+     ],
+     "distinct": {
+      "human_utrs": 41862,
+      "snv": 8738,
+      "egfp_controls": 5971,
+      "mcherry": 5963,
+      "target_no_uaug_no_stop": 5300,
+      "target_allow_uaug_allow_stop": 5020,
+      "sergii_utrs": 4882,
+      "target_no_uaug_allow_stop": 4848,
+      "step_worst_to_best_allow_uatg": 4847,
+      "step_worst_to_best_no_uatg": 4403,
+      "egfp_poor_performers": 3257,
+      "step_random_to_best_no_uatgs": 2499,
+      "step_random_to_best_allow_uatg": 2427
+     },
+     "alphabet": "_abcdefghlmnoprstuvwy"
+    },
+    "mother": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 100017,
+     "len_min": 50,
+     "len_max": 50,
+     "examples": [
+      "CCCACCCCGGGCTCTCTCCTGGCCTCCCACCCCCGCGCCCGGCTTCCACC",
+      "CCGGCCTCAGCGTCCTGGCTATGGACATCACTCAGTTAAGGTCCCTTACG"
+     ],
+     "alphabet": "ACGT"
+    },
+    "designed": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 100017,
+     "len_min": 4,
+     "len_max": 5,
+     "examples": [
+      "True",
+      "False"
+     ],
+     "distinct": {
+      "False": 53029,
+      "True": 46988
+     }
+    },
+    "match_score": {
+     "n_present": 100017,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 2,
+     "len_max": 3,
+     "examples": [
+      "0.0",
+      "98"
+     ],
+     "min": 0.0,
+     "max": 98.0,
+     "mean": 49.3568893288141,
+     "distinct": {
+      "0.0": 46988,
+      "98": 34393,
+      "96": 6266,
+      "74": 4295,
+      "76": 3350,
+      "78": 1259,
+      "94": 681,
+      "80": 607,
+      "82": 445,
+      "84": 420,
+      "72": 414,
+      "86": 300,
+      "92": 219,
+      "88": 217,
+      "90": 162,
+      "70": 1
+     }
+    }
+   },
+   "seconds": 3.2
+  },
+  {
+   "file": "GSM4084997_varying_length_25to100.csv.gz",
+   "bytes_compressed": 15437518,
+   "n_rows": 106530,
+   "n_columns": 33,
+   "columns": [
+    "Unnamed: 0",
+    "utr",
+    "set",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "total_reads",
+    "r0",
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "total",
+    "rl",
+    "len"
+   ],
+   "column_stats": {
+    "Unnamed: 0": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 6,
+     "examples": [
+      "0",
+      "100000"
+     ],
+     "min": 0.0,
+     "max": 106529.0,
+     "mean": 53264.5
+    },
+    "utr": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 106530,
+     "len_min": 25,
+     "len_max": 100,
+     "examples": [
+      "GTTTTTGGCGCTCCCCTCTTAGCTT",
+      "AACCGGGTCACATGGCCCGCGGGACAAC"
+     ],
+     "alphabet": "ACGT"
+    },
+    "set": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": false,
+     "n_not_numeric": 106530,
+     "len_min": 5,
+     "len_max": 10,
+     "examples": [
+      "random",
+      "human"
+     ],
+     "distinct": {
+      "random": 87000,
+      "human": 16739,
+      "controls": 1017,
+      "with_uaugs": 900,
+      "no_uaugs": 874
+     },
+     "alphabet": "ahmnu"
+    },
+    "0": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "128",
+      "207"
+     ],
+     "min": 0.0,
+     "max": 970.0,
+     "mean": 25.61195907256172
+    },
+    "1": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "88",
+      "280"
+     ],
+     "min": 0.0,
+     "max": 1076.0,
+     "mean": 25.27534027973341
+    },
+    "2": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "90",
+      "260"
+     ],
+     "min": 0.0,
+     "max": 668.0,
+     "mean": 25.100544447573455
+    },
+    "3": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "97",
+      "234"
+     ],
+     "min": 0.0,
+     "max": 529.0,
+     "mean": 20.28509340091993
+    },
+    "4": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "169",
+      "132"
+     ],
+     "min": 0.0,
+     "max": 527.0,
+     "mean": 28.544015770205576
+    },
+    "5": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "171",
+      "98"
+     ],
+     "min": 0.0,
+     "max": 488.0,
+     "mean": 29.972580493757626
+    },
+    "6": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "130",
+      "29"
+     ],
+     "min": 0.0,
+     "max": 307.0,
+     "mean": 18.740242185299916
+    },
+    "7": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "154",
+      "78"
+     ],
+     "min": 0.0,
+     "max": 582.0,
+     "mean": 40.606120341687785
+    },
+    "8": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "158",
+      "112"
+     ],
+     "min": 0.0,
+     "max": 609.0,
+     "mean": 45.2212710034732
+    },
+    "9": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "175",
+      "130"
+     ],
+     "min": 0.0,
+     "max": 488.0,
+     "mean": 40.41255045527082
+    },
+    "10": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "128",
+      "105"
+     ],
+     "min": 0.0,
+     "max": 354.0,
+     "mean": 29.65124378109453
+    },
+    "11": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "200",
+      "125"
+     ],
+     "min": 0.0,
+     "max": 480.0,
+     "mean": 40.03608373228199
+    },
+    "12": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 3,
+     "examples": [
+      "123",
+      "240"
+     ],
+     "min": 0.0,
+     "max": 615.0,
+     "mean": 31.406007697362245
+    },
+    "total_reads": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 1,
+     "len_max": 4,
+     "examples": [
+      "1811",
+      "2030"
+     ],
+     "min": 1.0,
+     "max": 4902.0,
+     "mean": 400.8630526612222
+    },
+    "r0": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0826119298912",
+      "0.111487890018"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08086359944410347,
+     "alphabet": ".0123456789"
+    },
+    "r1": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0574560448465",
+      "0.152558229033"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08183492384494581,
+     "alphabet": ".0123456789"
+    },
+    "r2": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.058864567506",
+      "0.141908806869"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08320317410807061,
+     "alphabet": ".0123456789"
+    },
+    "r3": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0791955969788",
+      "0.159429877588"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0770959830640633,
+     "alphabet": ".0123456789"
+    },
+    "r4": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0984921632937",
+      "0.064196811117"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07329405500985635,
+     "alphabet": ".0123456789"
+    },
+    "r5": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0950936039537",
+      "0.0454784678387"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06971473915828662,
+     "alphabet": ".0123456789"
+    },
+    "r6": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.115682405718",
+      "0.0215350810088"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.06939811340368411,
+     "alphabet": ".0123456789"
+    },
+    "r7": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0631855450329",
+      "0.0267064504901"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07242954043788263,
+     "alphabet": ".0123456789"
+    },
+    "r8": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0581087630818",
+      "0.0343737662524"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.0759711152563843,
+     "alphabet": ".0123456789"
+    },
+    "r9": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0719102456779",
+      "0.0445780050151"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07862256292867428,
+     "alphabet": ".0123456789"
+    },
+    "r10": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0716952260686",
+      "0.0490788209132"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07744631192064749,
+     "alphabet": ".0123456789"
+    },
+    "r11": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0829802854483",
+      "0.0432792269076"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.07775683640050102,
+     "alphabet": ".0123456789"
+    },
+    "r12": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 16,
+     "examples": [
+      "0.0647236225026",
+      "0.105388566949"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.08236904502289914,
+     "alphabet": ".0123456789"
+    },
+    "total": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 12,
+     "len_max": 17,
+     "examples": [
+      "0.000557300515196",
+      "0.000667828412378"
+     ],
+     "min": 2.04962301284e-07,
+     "max": 0.00159152616373,
+     "mean": 0.00012017303029136099,
+     "alphabet": "-.0123456789e"
+    },
+    "rl": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 3,
+     "len_max": 14,
+     "examples": [
+      "5.38693228841",
+      "3.72691256327"
+     ],
+     "min": 0.0,
+     "max": 11.0,
+     "mean": 5.278126566172711,
+     "alphabet": ".0123456789"
+    },
+    "len": {
+     "n_present": 106530,
+     "n_missing": 0,
+     "all_numeric": true,
+     "n_not_numeric": 0,
+     "len_min": 2,
+     "len_max": 3,
+     "examples": [
+      "25",
+      "28"
+     ],
+     "min": 25.0,
+     "max": 100.0,
+     "mean": 61.93177508683
+    }
+   },
+   "seconds": 2.6
+  }
+ ]
+}

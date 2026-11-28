@@ -1,0 +1,19 @@
+# The raw GEO download (431 MB) is not versioned; scripts/01_download_data.py fetches it.
+data/raw/
+
+# The processed tables and the trained weights ARE versioned, about 28 MB in total, so that
+# `python run_all.py` rebuilds every figure and table on a fresh clone without the download
+# and without retraining.
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS
+Thumbs.db
+desktop.ini
