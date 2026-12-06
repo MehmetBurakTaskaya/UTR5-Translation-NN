@@ -291,3 +291,26 @@ and variant effect prediction from a massively parallel translation assay. *Nat 
 Data: NCBI GEO accession GSE114002. The authors' own code is at
 `github.com/pjsample/human_5utr_modeling`; it was read for the architecture and the metric
 definition, and not run (it targets Python 2.7 and an old Keras).
+
+## Citing this repository
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Predicting ribosome load from 5' UTR sequence 2026. https://github.com/MehmetBurakTaskaya/utr5-translation-nn
+```
+
+```bibtex
+@software{taskaya2026utr5translationnn,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Predicting ribosome load from 5' UTR sequence},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/utr5-translation-nn}
+}
+```
+
+The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.

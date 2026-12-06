@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Predicting ribosome load from 5' UTR sequence"
+message: "If you use this work, please cite this repository."
+type: software
+authors:
+  - family-names: Taşkaya
+    given-names: Mehmet Burak
+    orcid: "https://orcid.org/0009-0002-0178-5199"
+repository-code: "https://github.com/MehmetBurakTaskaya/UTR5-Translation-NN"
+license: MIT
+date-released: 2026-11-29
